@@ -1,0 +1,2082 @@
+[
+  {
+    "question": "Fire Risk Assessment",
+    "type": "text"
+  },
+  {
+    "question": "This general assessment document aims to identify and reduce the risk of fire and can be used everywhere. It is divided into three sections: First section covers detailed information about the building and occupants.",
+    "type": "text"
+  },
+  {
+    "question": "The second section focuses on identifying hazards and control measures. Lastly, the third section sums up the assessment by generalizing the observation of the two components: 1) Likelihood of fire and 2) Consequences of fire",
+    "type": "text"
+  },
+  {
+    "question": "1/36",
+    "type": "text"
+  },
+  {
+    "question": "Title Page",
+    "type": "text"
+  },
+  {
+    "question": "Client/Site",
+    "type": "text"
+  },
+  {
+    "question": "Full Address",
+    "type": "text"
+  },
+  {
+    "question": "Fire Safety Officer",
+    "type": "text"
+  },
+  {
+    "question": "Text answer",
+    "type": "text"
+  },
+  {
+    "question": "Text answer",
+    "type": "text"
+  },
+  {
+    "question": "Text answer",
+    "type": "text"
+  },
+  {
+    "question": "2/36",
+    "type": "text"
+  },
+  {
+    "question": "Prepared by",
+    "type": "text"
+  },
+  {
+    "question": "Date of Previous Fire Risk Assessment",
+    "type": "text"
+  },
+  {
+    "question": "Text answer",
+    "type": "text"
+  },
+  {
+    "question": "Date/time",
+    "type": "date"
+  },
+  {
+    "question": "Enter Date:",
+    "type": "date"
+  },
+  {
+    "question": "/\t/",
+    "type": "text"
+  },
+  {
+    "question": "Date of Fire Risk Assessment\tDate/time",
+    "type": "date"
+  },
+  {
+    "question": "Enter Date:",
+    "type": "date"
+  },
+  {
+    "question": "/\t/",
+    "type": "text"
+  },
+  {
+    "question": "Suggested Date for Review\tDate/time",
+    "type": "date"
+  },
+  {
+    "question": "Enter Date:",
+    "type": "date"
+  },
+  {
+    "question": "/\t/",
+    "type": "text"
+  },
+  {
+    "question": "3/36",
+    "type": "text"
+  },
+  {
+    "question": "Information",
+    "type": "text"
+  },
+  {
+    "question": "GENERAL INFORMATION",
+    "type": "text"
+  },
+  {
+    "question": "The Premises",
+    "type": "text"
+  },
+  {
+    "question": "Number of Floors",
+    "type": "text"
+  },
+  {
+    "question": "Brief details about the construction",
+    "type": "text"
+  },
+  {
+    "question": "Instruction",
+    "type": "text"
+  },
+  {
+    "question": "Text answer",
+    "type": "text"
+  },
+  {
+    "question": "Text answer",
+    "type": "text"
+  },
+  {
+    "question": "4/36",
+    "type": "text"
+  },
+  {
+    "question": "Use of the premises",
+    "type": "text"
+  },
+  {
+    "question": "The Occupants",
+    "type": "text"
+  },
+  {
+    "question": "Approximate maximum number",
+    "type": "text"
+  },
+  {
+    "question": "Number of Sleeping Occupants",
+    "type": "text"
+  },
+  {
+    "question": "Text answer",
+    "type": "text"
+  },
+  {
+    "question": "Instruction",
+    "type": "text"
+  },
+  {
+    "question": "Text answer",
+    "type": "text"
+  },
+  {
+    "question": "Text answer",
+    "type": "text"
+  },
+  {
+    "question": "5/36",
+    "type": "text"
+  },
+  {
+    "question": "Number of Disabled Occupants",
+    "type": "text"
+  },
+  {
+    "question": "Number of Minor Occupants",
+    "type": "text"
+  },
+  {
+    "question": "Number of Elderly Occupants",
+    "type": "text"
+  },
+  {
+    "question": "Text answer",
+    "type": "text"
+  },
+  {
+    "question": "Text answer",
+    "type": "text"
+  },
+  {
+    "question": "Text answer",
+    "type": "text"
+  },
+  {
+    "question": "6/36",
+    "type": "text"
+  },
+  {
+    "question": "Others\tText answer",
+    "type": "text"
+  },
+  {
+    "question": "7/36",
+    "type": "text"
+  },
+  {
+    "question": "Hazard and Risk Identification",
+    "type": "text"
+  },
+  {
+    "question": "HAZARD AND RISK FACTORS",
+    "type": "text"
+  },
+  {
+    "question": "What are the factors present in the inspected area?\tMultiple choice You may choose multiple items.",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "*You may also add photos, notes, and actions by clicking the paperclip icon.",
+    "type": "text"
+  },
+  {
+    "question": "[ ] Smoking [ ] Cooking [ ] Electrical",
+    "type": "text"
+  },
+  {
+    "question": "[ ] Portable Heaters [ ] Use of Candles",
+    "type": "text"
+  },
+  {
+    "question": "[ ] Deliberate Ignition",
+    "type": "text"
+  },
+  {
+    "question": "[ ] Alcohol or Drug Use [ ] Hoarding (Access)",
+    "type": "text"
+  },
+  {
+    "question": "[ ] Oxygen",
+    "type": "text"
+  },
+  {
+    "question": "[ ] Sensory Impairment",
+    "type": "text"
+  },
+  {
+    "question": "[ ] Other: ____________________",
+    "type": "text"
+  },
+  {
+    "question": "If answer is Smoking\tAnswer Question(s) 1.0",
+    "type": "text"
+  },
+  {
+    "question": "Smoking",
+    "type": "text"
+  },
+  {
+    "question": "Select a circumstance observed\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] No signs of careless handling [ ] Has signs of careless handling",
+    "type": "text"
+  },
+  {
+    "question": "If answer is Has signs of careless handling",
+    "type": "text"
+  },
+  {
+    "question": "1.0 - Does not use reduced ignition propensity",
+    "type": "text"
+  },
+  {
+    "question": "Answer Question(s) 1.0, 1.1, 1.2,",
+    "type": "text"
+  },
+  {
+    "question": "1.3, 1.4",
+    "type": "text"
+  },
+  {
+    "question": "Select one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No",
+    "type": "text"
+  },
+  {
+    "question": "8/36",
+    "type": "text"
+  },
+  {
+    "question": "1.1 - Discarded cigarettes and matches\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No",
+    "type": "text"
+  },
+  {
+    "question": "1.2 - Found few burns on carpets\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No",
+    "type": "text"
+  },
+  {
+    "question": "1.3 - Cigarette burns to clothes or furnishings\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No",
+    "type": "text"
+  },
+  {
+    "question": "1.4 - Are there more details observed?\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes",
+    "type": "text"
+  },
+  {
+    "question": "[ ] None",
+    "type": "text"
+  },
+  {
+    "question": "If answer is Yes",
+    "type": "text"
+  },
+  {
+    "question": "Detail",
+    "type": "text"
+  },
+  {
+    "question": "Please provide further information here",
+    "type": "text"
+  },
+  {
+    "question": "Answer Question(s) 1.4.0",
+    "type": "text"
+  },
+  {
+    "question": "Repeat section",
+    "type": "text"
+  },
+  {
+    "question": "Text answer",
+    "type": "text"
+  },
+  {
+    "question": "9/36",
+    "type": "text"
+  },
+  {
+    "question": "If answer is Cooking\tAnswer Question(s) 1.1",
+    "type": "text"
+  },
+  {
+    "question": "Cooking",
+    "type": "text"
+  },
+  {
+    "question": "Select a circumstance observed\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] No evidence or suggestion of careless behavior [ ] Has evidence or suggestion of careless behavior",
+    "type": "text"
+  },
+  {
+    "question": "If answer is Has evidence or suggestion of careless behavior",
+    "type": "text"
+  },
+  {
+    "question": "1.0 - Inappropriate use of cooking equipment (e.g. microwave ovens).",
+    "type": "text"
+  },
+  {
+    "question": "Answer Question(s) 1.0, 1.1, 1.2,",
+    "type": "text"
+  },
+  {
+    "question": "1.3, 1.4",
+    "type": "text"
+  },
+  {
+    "question": "Select one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No",
+    "type": "text"
+  },
+  {
+    "question": "1.1 - May occasionally leave cooking unattended.\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No",
+    "type": "text"
+  },
+  {
+    "question": "1.2 - Likely to leave cooking unattended.\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No",
+    "type": "text"
+  },
+  {
+    "question": "1.3 - History of alarm signals or small fires from cooking.\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No",
+    "type": "text"
+  },
+  {
+    "question": "1.4 - Are there more details observed?\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes",
+    "type": "text"
+  },
+  {
+    "question": "[ ] None",
+    "type": "text"
+  },
+  {
+    "question": "10/36",
+    "type": "text"
+  },
+  {
+    "question": "If answer is Yes",
+    "type": "text"
+  },
+  {
+    "question": "Detail",
+    "type": "text"
+  },
+  {
+    "question": "Please provide further information here",
+    "type": "text"
+  },
+  {
+    "question": "If answer is Electrical",
+    "type": "text"
+  },
+  {
+    "question": "Answer Question(s) 1.4.0",
+    "type": "text"
+  },
+  {
+    "question": "Repeat section",
+    "type": "text"
+  },
+  {
+    "question": "Text answer",
+    "type": "text"
+  },
+  {
+    "question": "Answer Question(s) 1.2",
+    "type": "text"
+  },
+  {
+    "question": "Electrical",
+    "type": "text"
+  },
+  {
+    "question": "Including equipment and extensive use of extension leads and adapters and/or electric blankets",
+    "type": "text"
+  },
+  {
+    "question": "Select a circumstance observed",
+    "type": "text"
+  },
+  {
+    "question": "Instruction",
+    "type": "text"
+  },
+  {
+    "question": "Select one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Safe and maintained",
+    "type": "text"
+  },
+  {
+    "question": "[ ] Adequately maintained [ ] Lack of maintenance",
+    "type": "text"
+  },
+  {
+    "question": "If answer is Lack of maintenance",
+    "type": "text"
+  },
+  {
+    "question": "2.0 - Cube adapters used",
+    "type": "text"
+  },
+  {
+    "question": "Answer Question(s) 2.0, 2.1, 2.2,",
+    "type": "text"
+  },
+  {
+    "question": "2.3, 2.4, 2.5",
+    "type": "text"
+  },
+  {
+    "question": "Select one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "11/36",
+    "type": "text"
+  },
+  {
+    "question": "[ ] Yes [ ] No",
+    "type": "text"
+  },
+  {
+    "question": "2.1 - Potential overloading of circuits\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No",
+    "type": "text"
+  },
+  {
+    "question": "2.2 - Worn equipment or cables\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No",
+    "type": "text"
+  },
+  {
+    "question": "2.3 - REFERENCE: Extension cables in good working condition",
+    "type": "text"
+  },
+  {
+    "question": "[This is an example of how you can use iAuditor to include best practice reference images in your templates to assist with inspections]",
+    "type": "text"
+  },
+  {
+    "question": "2.4 - Electric blankets not maintained regularly",
+    "type": "text"
+  },
+  {
+    "question": "Media",
+    "type": "text"
+  },
+  {
+    "question": "Select one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No",
+    "type": "text"
+  },
+  {
+    "question": "12/36",
+    "type": "text"
+  },
+  {
+    "question": "2.5 - Are there more details observed?\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes",
+    "type": "text"
+  },
+  {
+    "question": "[ ] None",
+    "type": "text"
+  },
+  {
+    "question": "If answer is Yes",
+    "type": "text"
+  },
+  {
+    "question": "Detail",
+    "type": "text"
+  },
+  {
+    "question": "Please provide further information here",
+    "type": "text"
+  },
+  {
+    "question": "If answer is Portable Heaters",
+    "type": "text"
+  },
+  {
+    "question": "Answer Question(s) 2.5.0",
+    "type": "text"
+  },
+  {
+    "question": "Repeat section",
+    "type": "text"
+  },
+  {
+    "question": "Text answer",
+    "type": "text"
+  },
+  {
+    "question": "Answer Question(s) 1.3",
+    "type": "text"
+  },
+  {
+    "question": "Portable Heaters",
+    "type": "text"
+  },
+  {
+    "question": "Select a circumstance observed\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Compliant with modern standards (oil filled radiators or convector) [ ] Higher hazard (fan heaters, radiant bar fires)",
+    "type": "text"
+  },
+  {
+    "question": "If answer is Higher hazard (fan heaters, radiant bar fires)\tAnswer Question(s) 1.0, 1.1, 1.2,",
+    "type": "text"
+  },
+  {
+    "question": "1.3",
+    "type": "text"
+  },
+  {
+    "question": "13/36",
+    "type": "text"
+  },
+  {
+    "question": "1.0 - Evidence of heaters sited too close to combustible materials\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes",
+    "type": "text"
+  },
+  {
+    "question": "[ ] None",
+    "type": "text"
+  },
+  {
+    "question": "1.1 - Likelihood of heaters sited too close to combustible materials\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes",
+    "type": "text"
+  },
+  {
+    "question": "[ ] None",
+    "type": "text"
+  },
+  {
+    "question": "1.2 - Potential for other careless use (e.g. drying clothes, warming\tSelect one meals, etc.)",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes",
+    "type": "text"
+  },
+  {
+    "question": "[ ] None",
+    "type": "text"
+  },
+  {
+    "question": "1.3 - Are there more details observed?\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes",
+    "type": "text"
+  },
+  {
+    "question": "[ ] None",
+    "type": "text"
+  },
+  {
+    "question": "If answer is Yes",
+    "type": "text"
+  },
+  {
+    "question": "Detail",
+    "type": "text"
+  },
+  {
+    "question": "Please provide further information here",
+    "type": "text"
+  },
+  {
+    "question": "Answer Question(s) 1.3.0",
+    "type": "text"
+  },
+  {
+    "question": "Repeat section",
+    "type": "text"
+  },
+  {
+    "question": "Text answer",
+    "type": "text"
+  },
+  {
+    "question": "14/36",
+    "type": "text"
+  },
+  {
+    "question": "If answer is Use of Candles\tAnswer Question(s) 1.4",
+    "type": "text"
+  },
+  {
+    "question": "Use of Candles",
+    "type": "text"
+  },
+  {
+    "question": "Select a circumstance observed\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Used with appropriate precautions",
+    "type": "text"
+  },
+  {
+    "question": "[ ] Used without appropriate precautions",
+    "type": "text"
+  },
+  {
+    "question": "If answer is Used without appropriate precautions",
+    "type": "text"
+  },
+  {
+    "question": "1.0 - List further details of the current circumstance",
+    "type": "text"
+  },
+  {
+    "question": "Detail",
+    "type": "text"
+  },
+  {
+    "question": "Please provide information here",
+    "type": "text"
+  },
+  {
+    "question": "If answer is Deliberate Ignition",
+    "type": "text"
+  },
+  {
+    "question": "Answer Question(s) 1.0, 1.1",
+    "type": "text"
+  },
+  {
+    "question": "Instruction",
+    "type": "text"
+  },
+  {
+    "question": "Repeat section",
+    "type": "text"
+  },
+  {
+    "question": "Text answer",
+    "type": "text"
+  },
+  {
+    "question": "Answer Question(s) 1.5",
+    "type": "text"
+  },
+  {
+    "question": "Deliberate Ignition",
+    "type": "text"
+  },
+  {
+    "question": "Select a circumstance observed\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "15/36",
+    "type": "text"
+  },
+  {
+    "question": "[ ] No history or likely potential",
+    "type": "text"
+  },
+  {
+    "question": "[ ] No history but has some potential [ ] Has history or potential",
+    "type": "text"
+  },
+  {
+    "question": "If answer is No history but has some potential",
+    "type": "text"
+  },
+  {
+    "question": "1.0 - List further details of the current circumstance",
+    "type": "text"
+  },
+  {
+    "question": "If answer is Has history or potential",
+    "type": "text"
+  },
+  {
+    "question": "1.1 - Previous history of deliberate ignition",
+    "type": "text"
+  },
+  {
+    "question": "Answer Question(s) 1.0",
+    "type": "text"
+  },
+  {
+    "question": "Text answer",
+    "type": "text"
+  },
+  {
+    "question": "Answer Question(s) 1.1, 1.2, 1.3",
+    "type": "text"
+  },
+  {
+    "question": "Select one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No",
+    "type": "text"
+  },
+  {
+    "question": "1.2 - History of malicious false alarms to the fire and rescue service\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No",
+    "type": "text"
+  },
+  {
+    "question": "1.3 - Are there more details observed?\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes",
+    "type": "text"
+  },
+  {
+    "question": "[ ] None",
+    "type": "text"
+  },
+  {
+    "question": "16/36",
+    "type": "text"
+  },
+  {
+    "question": "If answer is Yes",
+    "type": "text"
+  },
+  {
+    "question": "Detail",
+    "type": "text"
+  },
+  {
+    "question": "Please provide further information here",
+    "type": "text"
+  },
+  {
+    "question": "If answer is Alcohol or Drug Use",
+    "type": "text"
+  },
+  {
+    "question": "Answer Question(s) 1.3.0",
+    "type": "text"
+  },
+  {
+    "question": "Repeat section",
+    "type": "text"
+  },
+  {
+    "question": "Text answer",
+    "type": "text"
+  },
+  {
+    "question": "Answer Question(s) 1.6",
+    "type": "text"
+  },
+  {
+    "question": "Alcohol or Drug Use",
+    "type": "text"
+  },
+  {
+    "question": "Select a circumstance observed\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Without high fire risk behavior [ ] With high fire risk behavior",
+    "type": "text"
+  },
+  {
+    "question": "If answer is With high fire risk behavior",
+    "type": "text"
+  },
+  {
+    "question": "1.0 - Evidence or likelihood of careless handling of smoking materials",
+    "type": "text"
+  },
+  {
+    "question": "Answer Question(s) 1.0, 1.1, 1.2",
+    "type": "text"
+  },
+  {
+    "question": "Select one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No",
+    "type": "text"
+  },
+  {
+    "question": "17/36",
+    "type": "text"
+  },
+  {
+    "question": "1.1 - Evidence or likelihood of leaving cooking unattended\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No",
+    "type": "text"
+  },
+  {
+    "question": "1.2 - Are there more details observed?\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes",
+    "type": "text"
+  },
+  {
+    "question": "[ ] None",
+    "type": "text"
+  },
+  {
+    "question": "If answer is Yes",
+    "type": "text"
+  },
+  {
+    "question": "Detail",
+    "type": "text"
+  },
+  {
+    "question": "Please provide further information here",
+    "type": "text"
+  },
+  {
+    "question": "If answer is Hoarding (Access)",
+    "type": "text"
+  },
+  {
+    "question": "Answer Question(s) 1.2.0",
+    "type": "text"
+  },
+  {
+    "question": "Repeat section",
+    "type": "text"
+  },
+  {
+    "question": "Text answer",
+    "type": "text"
+  },
+  {
+    "question": "Answer Question(s) 1.7",
+    "type": "text"
+  },
+  {
+    "question": "Hoarding (access)",
+    "type": "text"
+  },
+  {
+    "question": "Select a circumstance observed\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] No hoarding, or hoarding of generally non-combustible materials that do not obstruct escape routes",
+    "type": "text"
+  },
+  {
+    "question": "18/36",
+    "type": "text"
+  },
+  {
+    "question": "[ ] Hoarding between clutter levels 1 and 413",
+    "type": "text"
+  },
+  {
+    "question": "If answer is Hoarding between clutter levels 1 and 413",
+    "type": "text"
+  },
+  {
+    "question": "1.0 - Hoarding confined to a single room",
+    "type": "text"
+  },
+  {
+    "question": "Answer Question(s) 1.0, 1.1, 1.2,",
+    "type": "text"
+  },
+  {
+    "question": "1.3, 1.4",
+    "type": "text"
+  },
+  {
+    "question": "Select one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No",
+    "type": "text"
+  },
+  {
+    "question": "1.1 - Hoarding in more than one room\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No",
+    "type": "text"
+  },
+  {
+    "question": "1.2 - Hoarding within escape route\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No",
+    "type": "text"
+  },
+  {
+    "question": "1.3 - List the types of materials hoarded",
+    "type": "text"
+  },
+  {
+    "question": "Material",
+    "type": "text"
+  },
+  {
+    "question": "Please specify",
+    "type": "text"
+  },
+  {
+    "question": "Instruction",
+    "type": "text"
+  },
+  {
+    "question": "Repeat section",
+    "type": "text"
+  },
+  {
+    "question": "Text answer",
+    "type": "text"
+  },
+  {
+    "question": "19/36",
+    "type": "text"
+  },
+  {
+    "question": "If answer is Oxygen\tAnswer Question(s) 1.8",
+    "type": "text"
+  },
+  {
+    "question": "Oxygen",
+    "type": "text"
+  },
+  {
+    "question": "Use of oxygen combined with high fire risk behavior\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No",
+    "type": "text"
+  },
+  {
+    "question": "Are there other details observed?\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No",
+    "type": "text"
+  },
+  {
+    "question": "If answer is Yes",
+    "type": "text"
+  },
+  {
+    "question": "Detail",
+    "type": "text"
+  },
+  {
+    "question": "Provide further information here",
+    "type": "text"
+  },
+  {
+    "question": "If answer is Sensory Impairment",
+    "type": "text"
+  },
+  {
+    "question": "Answer Question(s) 2.0",
+    "type": "text"
+  },
+  {
+    "question": "Repeat section",
+    "type": "text"
+  },
+  {
+    "question": "Text answer",
+    "type": "text"
+  },
+  {
+    "question": "Answer Question(s) 1.9",
+    "type": "text"
+  },
+  {
+    "question": "20/36",
+    "type": "text"
+  },
+  {
+    "question": "Sensory Impairment",
+    "type": "text"
+  },
+  {
+    "question": "Select a circumstance observed\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Hard of hearing, or partially sighted [ ] Deaf or blind",
+    "type": "text"
+  },
+  {
+    "question": "Please specify further details observed",
+    "type": "text"
+  },
+  {
+    "question": "Detail",
+    "type": "text"
+  },
+  {
+    "question": "Provide information here",
+    "type": "text"
+  },
+  {
+    "question": "If answer is Arson",
+    "type": "text"
+  },
+  {
+    "question": "Instruction",
+    "type": "text"
+  },
+  {
+    "question": "Repeat section",
+    "type": "text"
+  },
+  {
+    "question": "Text answer",
+    "type": "text"
+  },
+  {
+    "question": "Answer Question(s) 1.10",
+    "type": "text"
+  },
+  {
+    "question": "Arson",
+    "type": "text"
+  },
+  {
+    "question": "Select a circumstance observed\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Very secured",
+    "type": "text"
+  },
+  {
+    "question": "[ ] Has reasonable security [ ] No security at all",
+    "type": "text"
+  },
+  {
+    "question": "21/36",
+    "type": "text"
+  },
+  {
+    "question": "If answer is No security at all",
+    "type": "text"
+  },
+  {
+    "question": "1.0 - Are there fire loads in close proximity from the premise?",
+    "type": "text"
+  },
+  {
+    "question": "Answer Question(s) 1.0, 1.1",
+    "type": "text"
+  },
+  {
+    "question": "Select one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No",
+    "type": "text"
+  },
+  {
+    "question": "1.1 - Are there more details observed?\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes",
+    "type": "text"
+  },
+  {
+    "question": "[ ] None",
+    "type": "text"
+  },
+  {
+    "question": "If answer is Yes",
+    "type": "text"
+  },
+  {
+    "question": "Detail",
+    "type": "text"
+  },
+  {
+    "question": "Provide further information here",
+    "type": "text"
+  },
+  {
+    "question": "If answer is Housekeeping",
+    "type": "text"
+  },
+  {
+    "question": "Answer Question(s) 1.1.0",
+    "type": "text"
+  },
+  {
+    "question": "Repeat section",
+    "type": "text"
+  },
+  {
+    "question": "Text answer",
+    "type": "text"
+  },
+  {
+    "question": "Answer Question(s) 1.11",
+    "type": "text"
+  },
+  {
+    "question": "Housekeeping",
+    "type": "text"
+  },
+  {
+    "question": "Select a circumstance observed\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "22/36",
+    "type": "text"
+  },
+  {
+    "question": "[ ] Adequate",
+    "type": "text"
+  },
+  {
+    "question": "[ ] Inadequate",
+    "type": "text"
+  },
+  {
+    "question": "If answer is Inadequate\tAnswer Question(s) 1.0, 1.1, 1.2,",
+    "type": "text"
+  },
+  {
+    "question": "1.3",
+    "type": "text"
+  },
+  {
+    "question": "1.0 - Combustible materials appear to be unseparated from ignition\tSelect one sources",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No",
+    "type": "text"
+  },
+  {
+    "question": "1.1 - No appropriate storage of hazardous materials\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No",
+    "type": "text"
+  },
+  {
+    "question": "1.2 - Inappropriate storage of Combustible materials\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No",
+    "type": "text"
+  },
+  {
+    "question": "1.3 - Are there more details observed?\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes",
+    "type": "text"
+  },
+  {
+    "question": "[ ] None",
+    "type": "text"
+  },
+  {
+    "question": "If answer is Yes",
+    "type": "text"
+  },
+  {
+    "question": "Detail",
+    "type": "text"
+  },
+  {
+    "question": "Provide further information here",
+    "type": "text"
+  },
+  {
+    "question": "Answer Question(s) 1.3.0",
+    "type": "text"
+  },
+  {
+    "question": "Repeat section",
+    "type": "text"
+  },
+  {
+    "question": "Text answer",
+    "type": "text"
+  },
+  {
+    "question": "23/36",
+    "type": "text"
+  },
+  {
+    "question": "If answer is Dangerous Substances\tAnswer Question(s) 1.12",
+    "type": "text"
+  },
+  {
+    "question": "Dangerous Substances",
+    "type": "text"
+  },
+  {
+    "question": "Select a circumstance observed\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Stored and used with precaution [ ] Not stored properly",
+    "type": "text"
+  },
+  {
+    "question": "If answer is Not stored properly",
+    "type": "text"
+  },
+  {
+    "question": "1.0 - List observations",
+    "type": "text"
+  },
+  {
+    "question": "If answer is Other factors",
+    "type": "text"
+  },
+  {
+    "question": "Answer Question(s) 1.0",
+    "type": "text"
+  },
+  {
+    "question": "Text answer",
+    "type": "text"
+  },
+  {
+    "question": "Answer Question(s) 1.13",
+    "type": "text"
+  },
+  {
+    "question": "Other Factors",
+    "type": "text"
+  },
+  {
+    "question": "Please list factors not mentioned above and provide further details to each.",
+    "type": "text"
+  },
+  {
+    "question": "Risk Factor",
+    "type": "text"
+  },
+  {
+    "question": "Instruction",
+    "type": "text"
+  },
+  {
+    "question": "Repeat section",
+    "type": "text"
+  },
+  {
+    "question": "24/36",
+    "type": "text"
+  },
+  {
+    "question": "State them here\tText answer",
+    "type": "text"
+  },
+  {
+    "question": "25/36",
+    "type": "text"
+  },
+  {
+    "question": "Fire Protection Measures",
+    "type": "text"
+  },
+  {
+    "question": "FIRE PROTECTION MEASURES",
+    "type": "text"
+  },
+  {
+    "question": "1. Means of Escape from Fire",
+    "type": "text"
+  },
+  {
+    "question": "It is considered that the premises are provided with reasonable means of escape in case of fire",
+    "type": "text"
+  },
+  {
+    "question": "Instruction",
+    "type": "text"
+  },
+  {
+    "question": "Select one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No [ ] N/A",
+    "type": "text"
+  },
+  {
+    "question": "Has adequate design of escape routes?\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No [ ] N/A",
+    "type": "text"
+  },
+  {
+    "question": "Has adequate provision of exits?\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No [ ] N/A",
+    "type": "text"
+  },
+  {
+    "question": "Exits easily and immediately openable where necessary?\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No [ ] N/A",
+    "type": "text"
+  },
+  {
+    "question": "Fire exits open in direction of escape where necessary?\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No [ ] N/A",
+    "type": "text"
+  },
+  {
+    "question": "26/36",
+    "type": "text"
+  },
+  {
+    "question": "Avoidance of sliding or revolving doors as fire exits where\tSelect one necessary?",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No [ ] N/A",
+    "type": "text"
+  },
+  {
+    "question": "Satisfactory means for securing exits?\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No [ ] N/A",
+    "type": "text"
+  },
+  {
+    "question": "Has alternative means of escape?\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No [ ] N/A",
+    "type": "text"
+  },
+  {
+    "question": "Escape routes unobstructed?\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No [ ] N/A",
+    "type": "text"
+  },
+  {
+    "question": "It is considered that the premises are provided with reasonable\tSelect one arrangements for means of escape for disabled people.",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No [ ] N/A",
+    "type": "text"
+  },
+  {
+    "question": "2. Emergency Escape Lighting",
+    "type": "text"
+  },
+  {
+    "question": "Has reasonable standard of emergency escape lighting provided?",
+    "type": "text"
+  },
+  {
+    "question": "Instruction",
+    "type": "text"
+  },
+  {
+    "question": "Select one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No",
+    "type": "text"
+  },
+  {
+    "question": "27/36",
+    "type": "text"
+  },
+  {
+    "question": "[ ] N/A",
+    "type": "text"
+  },
+  {
+    "question": "Fire Safety Signs and Notices",
+    "type": "text"
+  },
+  {
+    "question": "Has reasonable standard of fire safety signs and notices?",
+    "type": "text"
+  },
+  {
+    "question": "Instruction",
+    "type": "text"
+  },
+  {
+    "question": "Select one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No [ ] N/A",
+    "type": "text"
+  },
+  {
+    "question": "3. Means of Giving Warning in case of Fire",
+    "type": "text"
+  },
+  {
+    "question": "Has reasonable manually operated electrical fire alarm system provided?",
+    "type": "text"
+  },
+  {
+    "question": "Instruction",
+    "type": "text"
+  },
+  {
+    "question": "Select one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No [ ] N/A",
+    "type": "text"
+  },
+  {
+    "question": "Has automatic fire detection provided?\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No [ ] N/A",
+    "type": "text"
+  },
+  {
+    "question": "Has remote transmission of alarm signals?\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No [ ] N/A",
+    "type": "text"
+  },
+  {
+    "question": "4. Manual Fire Extinguishing Appliances",
+    "type": "text"
+  },
+  {
+    "question": "Has reasonable provision of portable fire extinguishers?",
+    "type": "text"
+  },
+  {
+    "question": "Instruction",
+    "type": "text"
+  },
+  {
+    "question": "Select one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No",
+    "type": "text"
+  },
+  {
+    "question": "28/36",
+    "type": "text"
+  },
+  {
+    "question": "[ ] N/A",
+    "type": "text"
+  },
+  {
+    "question": "Hose reels provided?\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No [ ] N/A",
+    "type": "text"
+  },
+  {
+    "question": "Are all fire extinguishing appliances readily accessible?\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No [ ] N/A",
+    "type": "text"
+  },
+  {
+    "question": "5. Procedures and Arrangements",
+    "type": "text"
+  },
+  {
+    "question": "Are procedures in the event of fire appropriate and properly documented?",
+    "type": "text"
+  },
+  {
+    "question": "Instruction",
+    "type": "text"
+  },
+  {
+    "question": "Select one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No [ ] N/A",
+    "type": "text"
+  },
+  {
+    "question": "Are there suitable arrangements for Summoning the fire and rescue\tSelect one service?",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No [ ] N/A",
+    "type": "text"
+  },
+  {
+    "question": "Are there suitable arrangements to meet provide relevant\tSelect one information, including that related to hazards to firefighters?",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No [ ] N/A",
+    "type": "text"
+  },
+  {
+    "question": "Are there suitable arrangements for ensuring that the premises\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "29/36",
+    "type": "text"
+  },
+  {
+    "question": "have been evacuated?",
+    "type": "text"
+  },
+  {
+    "question": "[ ] Yes [ ] No [ ] N/A",
+    "type": "text"
+  },
+  {
+    "question": "Is there a suitable fire assembly point(s)?\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No [ ] N/A",
+    "type": "text"
+  },
+  {
+    "question": "Are there adequate procedures for evacuation of any disabled\tSelect one people who are likely to be to be present?",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No [ ] N/A",
+    "type": "text"
+  },
+  {
+    "question": "Persons nominated and trained to use fire extinguishing\tSelect one appliances?",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No [ ] N/A",
+    "type": "text"
+  },
+  {
+    "question": "Persons nominated and trained to assist with evacuation, including\tSelect one the evacuation of disabled people?",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No [ ] N/A",
+    "type": "text"
+  },
+  {
+    "question": "6. Training and Drills",
+    "type": "text"
+  },
+  {
+    "question": "Are all staff/members given adequate fire safety instruction and training?",
+    "type": "text"
+  },
+  {
+    "question": "Instruction",
+    "type": "text"
+  },
+  {
+    "question": "Select one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes",
+    "type": "text"
+  },
+  {
+    "question": "30/36",
+    "type": "text"
+  },
+  {
+    "question": "[ ] No [ ] N/A",
+    "type": "text"
+  },
+  {
+    "question": "If answer is Yes",
+    "type": "text"
+  },
+  {
+    "question": "34.0 - Which of these items do the members or staff knowledgeable about?",
+    "type": "text"
+  },
+  {
+    "question": "You may select multiple items.",
+    "type": "text"
+  },
+  {
+    "question": "Answer Question(s) 34.0",
+    "type": "text"
+  },
+  {
+    "question": "Multiple choice",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Fire risks",
+    "type": "text"
+  },
+  {
+    "question": "[ ] Fire safety measures",
+    "type": "text"
+  },
+  {
+    "question": "[ ] Action in the event of a fire",
+    "type": "text"
+  },
+  {
+    "question": "[ ] Action on hearing the fire alarm signal",
+    "type": "text"
+  },
+  {
+    "question": "[ ] Method of operation of manual call points [ ] Location and use of fire extinguishers",
+    "type": "text"
+  },
+  {
+    "question": "[ ] Means for summoning the fire and rescue service",
+    "type": "text"
+  },
+  {
+    "question": "[ ] Identity of persons nominated to assist with evacuation [ ] Fire drills",
+    "type": "text"
+  },
+  {
+    "question": "7. Testing and Maintenance",
+    "type": "text"
+  },
+  {
+    "question": "Has adequate maintenance of premises?",
+    "type": "text"
+  },
+  {
+    "question": "Instruction",
+    "type": "text"
+  },
+  {
+    "question": "Select one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No [ ] N/A",
+    "type": "text"
+  },
+  {
+    "question": "Has weekly testing and periodic servicing of fire detection and\tSelect one alarm system?",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No [ ] N/A",
+    "type": "text"
+  },
+  {
+    "question": "Has monthly and annual testing routines for emergency escape\tSelect one lighting?",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No",
+    "type": "text"
+  },
+  {
+    "question": "31/36",
+    "type": "text"
+  },
+  {
+    "question": "[ ] N/A",
+    "type": "text"
+  },
+  {
+    "question": "Has annual maintenance of fire extinguishing appliances?\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No [ ] N/A",
+    "type": "text"
+  },
+  {
+    "question": "Has periodic inspection of external escape staircases and gangways?\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No [ ] N/A",
+    "type": "text"
+  },
+  {
+    "question": "Has weekly and monthly testing, six monthly inspections and\tSelect one annual testing of firefighting lifts?",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No [ ] N/A",
+    "type": "text"
+  },
+  {
+    "question": "Has weekly testing and periodic inspection of sprinkler\tSelect one installations?",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No [ ] N/A",
+    "type": "text"
+  },
+  {
+    "question": "Has routine checks of final exit doors and/or security fastenings?\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No [ ] N/A",
+    "type": "text"
+  },
+  {
+    "question": "Has annual inspection and testing of lightning protection system?\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No [ ] N/A",
+    "type": "text"
+  },
+  {
+    "question": "32/36",
+    "type": "text"
+  },
+  {
+    "question": "8. Records",
+    "type": "text"
+  },
+  {
+    "question": "Appropriate records of:",
+    "type": "text"
+  },
+  {
+    "question": "Fire drills?",
+    "type": "text"
+  },
+  {
+    "question": "Instruction",
+    "type": "text"
+  },
+  {
+    "question": "Select one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No [ ] N/A",
+    "type": "text"
+  },
+  {
+    "question": "Fire training?\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No [ ] N/A",
+    "type": "text"
+  },
+  {
+    "question": "Fire alarm tests?\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No [ ] N/A",
+    "type": "text"
+  },
+  {
+    "question": "Emergency escape lighting tests?\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No [ ] N/A",
+    "type": "text"
+  },
+  {
+    "question": "Maintenance and testing of other fire protection Systems?\tSelect one",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Yes [ ] No [ ] N/A",
+    "type": "text"
+  },
+  {
+    "question": "33/36",
+    "type": "text"
+  },
+  {
+    "question": "Overall Assessment",
+    "type": "text"
+  },
+  {
+    "question": "The following simple fire risk level estimator is based on a commonly used\tInstruction health and safety risk level estimator.",
+    "type": "text"
+  },
+  {
+    "question": "Media",
+    "type": "text"
+  },
+  {
+    "question": "DEFINITION OF TERMS (Risk from Fire)\tInstruction",
+    "type": "text"
+  },
+  {
+    "question": "Media",
+    "type": "text"
+  },
+  {
+    "question": "Taking into account the fire prevention measures observed at the\tSelect one time of this risk assessment, it is considered that the risk from fire",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "(likelihood of fire) at these premises is:",
+    "type": "text"
+  },
+  {
+    "question": "[ ] LOW",
+    "type": "text"
+  },
+  {
+    "question": "[ ] MEDIUM [ ] HIGH",
+    "type": "text"
+  },
+  {
+    "question": "DEFINITION OF TERMS (Risk Assessment)\tInstruction",
+    "type": "text"
+  },
+  {
+    "question": "34/36",
+    "type": "text"
+  },
+  {
+    "question": "Media",
+    "type": "text"
+  },
+  {
+    "question": "Taking into account the nature of the premises and the occupants,\tSelect one as well as the fire protection and procedural arrangements",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "observed at the time of this fire risk assessment, it is considered that the consequences for life safety in the event of fire would be:",
+    "type": "text"
+  },
+  {
+    "question": "[ ] SLIGHT HARM",
+    "type": "text"
+  },
+  {
+    "question": "[ ] MODERATE HARM [ ] EXTREME HARM",
+    "type": "text"
+  },
+  {
+    "question": "DEFINITION OF TERMS (Risk Level)\tInstruction",
+    "type": "text"
+  },
+  {
+    "question": "Media",
+    "type": "text"
+  },
+  {
+    "question": "Accordingly, it is considered that the risk to life from fire at these\tSelect one premises is:",
+    "type": "multiple_choice"
+  },
+  {
+    "question": "[ ] Trivial",
+    "type": "text"
+  },
+  {
+    "question": "35/36",
+    "type": "text"
+  },
+  {
+    "question": "[ ] Tolerable [ ] Moderate",
+    "type": "text"
+  },
+  {
+    "question": "[ ] Substantial [ ] Intolerable",
+    "type": "text"
+  },
+  {
+    "question": "COMPLETION",
+    "type": "text"
+  },
+  {
+    "question": "* Name of Responsible Person and Signature\tSignature",
+    "type": "signature"
+  },
+  {
+    "question": "Date:\t/\t/",
+    "type": "text"
+  },
+  {
+    "question": "* Assessor's Name and Signature\tSignature",
+    "type": "signature"
+  },
+  {
+    "question": "Date:\t/\t/",
+    "type": "text"
+  },
+  {
+    "question": "36/36",
+    "type": "text"
+  }
+]
